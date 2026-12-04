@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     siteName: "TapJournal",
     type: "website",
   },
+  itunes: { appId: "6760216187" },
 };
 
 export default function RootLayout({
