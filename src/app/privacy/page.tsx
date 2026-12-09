@@ -74,6 +74,30 @@ export default function Privacy() {
           </p>
 
           <h2 className={H2} style={HEAD}>
+            Apple Health
+          </h2>
+          <p>
+            Starting with TapJournal 1.2, you can choose to send your feelings
+            to the Health app. It is off until you turn it on in Settings
+            &rarr; Apple Health, and it needs iOS 18 or later. When it is on,
+            each entry that has feelings is written to Health as a State of
+            Mind entry: the time (or the day, for an All Day entry), your mood
+            score, the feelings that match Health&apos;s own list of words,
+            and the kind of activity (work, fitness, family, and so on).
+            Nothing else from the entry goes to Health: not the text, the
+            title, the people, the place, or your notes. Editing or deleting
+            an entry updates or removes its Health entry.
+          </p>
+          <p>
+            TapJournal only writes to Health. It never reads your Health data,
+            and it never asks to. What is written stays on your iPhone in the
+            Health app, under Apple&apos;s Health privacy, and is never used for
+            advertising or shared with anyone. Turning the setting off stops
+            new entries; what is already in Health stays until you remove it
+            there. Clearing your TapJournal data does not touch Health.
+          </p>
+
+          <h2 className={H2} style={HEAD}>
             Analytics, tracking, and purchases
           </h2>
           <p>
@@ -99,8 +123,9 @@ export default function Privacy() {
             Settings &rarr; Privacy &rarr; Clear All Data permanently deletes
             every entry, experience, category, person, custom feeling word,
             your About You text, and your writing-style preference from the
-            device. Deleting the app does the same. Because nothing is stored
-            with us, there is nothing further to request.
+            device, and turns Apple Health sync off. Deleting the app does the
+            same. Because nothing is stored with us, there is nothing further
+            to request.
           </p>
           <p>
             The Export option creates a plain-text copy of your journal for
